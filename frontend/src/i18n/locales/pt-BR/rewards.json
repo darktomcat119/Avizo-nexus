@@ -1,0 +1,38 @@
+{
+  "title": "Recompensas AVZO",
+  "subtitle": "Ganhe e resgate tokens por hábitos saudáveis",
+  "yourBalance": "Seu saldo",
+  "tabs": {
+    "overview": "Visão Geral",
+    "history": "Histórico",
+    "rewards": "Recompensas"
+  },
+  "howToEarn": "Como Ganhar",
+  "earn": {
+    "dailyCheckin": "Completar check-up diário",
+    "logVitals": "Registrar sinais vitais",
+    "completeMission": "Completar uma missão",
+    "weekStreak": "Sequência de 7 dias",
+    "mindfulness": "Exercício de mindfulness",
+    "labTest": "Realizar exame laboratorial"
+  },
+  "recentTransactions": "Transações Recentes",
+  "noTransactions": "Nenhuma transação ainda",
+  "howItWorks": "Como Funciona",
+  "steps": {
+    "s1": {
+      "title": "Ganhe",
+      "desc": "Complete ações saudáveis para ganhar tokens $AVZO"
+    },
+    "s2": {
+      "title": "Acompanhe",
+      "desc": "Monitore seu saldo e histórico de transações"
+    },
+    "s3": {
+      "title": "Resgate",
+      "desc": "Troque tokens por recompensas reais de saúde"
+    }
+  },
+  "transactionHistory": "Histórico de Transações",
+  "redeem": "Resgatar"
+}

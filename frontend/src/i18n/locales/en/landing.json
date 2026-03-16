@@ -1,0 +1,122 @@
+{
+  "nav": {
+    "features": "Features",
+    "howItWorks": "How it works",
+    "testimonials": "Testimonials",
+    "pricing": "Pricing",
+    "login": "Sign in",
+    "getStarted": "Get started"
+  },
+  "hero": {
+    "badge": "Predictive Health Intelligence",
+    "title1": "Your health,",
+    "titleHighlight": "predicted",
+    "title2": "before it happens.",
+    "subtitle": "Avizo Nexus monitors your vital signs in real time, detects patterns before they become problems, and connects you directly to your doctor when it matters most.",
+    "cta": "Start for free",
+    "ctaSecondary": "See how it works",
+    "trust1": "LGPD Compliant",
+    "trust2": "Multi-language",
+    "trust3": "Real-time sync"
+  },
+  "stats": {
+    "vitals": { "value": "8+", "label": "Vital parameters tracked" },
+    "alerts": { "value": "24/7", "label": "Smart alert monitoring" },
+    "users": { "value": "100%", "label": "Data under your control" },
+    "uptime": { "value": "99.9%", "label": "Platform uptime" }
+  },
+  "features": {
+    "tag": "All-in-one platform",
+    "title": "Everything you need to take control of your health",
+    "subtitle": "From real-time monitoring to predictive insights, Avizo Nexus gives you and your doctor a complete picture of your well-being.",
+    "vitals": { "title": "Real-Time Vitals", "desc": "Track blood pressure, heart rate, SpO2, glucose, temperature and more with automatic status classification." },
+    "score": { "title": "Health Score", "desc": "A dynamic 0-100 score calculated from your latest vitals, giving you an instant overview of your overall health." },
+    "alerts": { "title": "Smart Alerts", "desc": "Automatic notifications when any vital sign reaches warning or critical levels. Your doctor is notified too." },
+    "mind": { "title": "Mental Wellness", "desc": "Guided breathing exercises, meditation sessions, mood tracking, and stress management tools." },
+    "nutrition": { "title": "Nutrition Tracking", "desc": "Log meals, track calories, proteins, carbs and fats. Get personalized dietary recommendations." },
+    "rewards": { "title": "AVZO Rewards", "desc": "Earn AVZO tokens for healthy habits, completing missions, and maintaining streaks. Redeem for real rewards." },
+    "predictive": { "title": "Predictive Care", "desc": "AI-powered analysis detects health trends and risks before they escalate, enabling proactive prevention." },
+    "doctors": { "title": "Doctor Portal", "desc": "Share your health data directly with your physician. They see your vitals, alerts, and history in real time." },
+    "privacy": { "title": "Privacy First", "desc": "LGPD-compliant data handling. You choose what to share, with whom, and can export or delete your data anytime." }
+  },
+  "preview": {
+    "tag": "Clinical Dashboard",
+    "title": "Professional-grade monitoring at your fingertips",
+    "subtitle": "A clean, intuitive interface designed for both patients and healthcare professionals."
+  },
+  "howItWorks": {
+    "tag": "Simple setup",
+    "title": "Start in minutes, not hours",
+    "subtitle": "Getting started with Avizo Nexus is fast and straightforward.",
+    "step1": { "title": "Create your account", "desc": "Sign up for free and complete the health onboarding in just 2 minutes." },
+    "step2": { "title": "Connect your devices", "desc": "Pair your wearable or manually input your vitals. We support Garmin, SEER, and more." },
+    "step3": { "title": "Get your Health Score", "desc": "Your dynamic score is calculated automatically from your latest data." },
+    "step4": { "title": "Stay ahead of your health", "desc": "Receive smart alerts, predictive insights, and share everything with your doctor." }
+  },
+  "ecosystem": {
+    "tag": "Connected ecosystem",
+    "title": "One platform, all your health data",
+    "desc": "Avizo Nexus integrates with wearables, lab systems, and clinical devices to give you a unified health wallet you can carry anywhere.",
+    "item1": "Garmin, SEER, and wearable device sync",
+    "item2": "Lab test integration with automatic parsing",
+    "item3": "Digital vaccine passport with QR verification",
+    "item4": "Health data export in PDF and structured formats"
+  },
+  "testimonials": {
+    "tag": "What people say",
+    "title": "Trusted by patients and doctors alike",
+    "t1": { "name": "Dr. Carolina Mendes", "role": "Cardiologist", "text": "Avizo Nexus gives me real-time visibility into my patients' vitals between appointments. The alert system has helped me catch hypertensive episodes early." },
+    "t2": { "name": "Rafael Oliveira", "role": "Patient, 42", "text": "I never tracked my health before. The Health Score and rewards system make it feel like a game. I've been consistent for 3 months now." },
+    "t3": { "name": "Dr. Marcos Vieira", "role": "General Practitioner", "text": "The predictive care module is a game changer. I can see trends forming weeks before my patients even notice symptoms." }
+  },
+  "pricing": {
+    "tag": "Simple pricing",
+    "title": "Plans for every health journey",
+    "subtitle": "Start free, upgrade when you need more. No hidden fees, cancel anytime.",
+    "period": "month",
+    "popular": "Most popular",
+    "free": {
+      "name": "Basic",
+      "desc": "Essential health tracking",
+      "price": "R$0",
+      "f1": "Manual vital sign input",
+      "f2": "Health Score tracking",
+      "f3": "Basic alerts",
+      "cta": "Get started free"
+    },
+    "pro": {
+      "name": "Pro",
+      "desc": "Complete health intelligence",
+      "price": "R$29",
+      "f1": "Everything in Basic",
+      "f2": "Device integration",
+      "f3": "Predictive Care AI",
+      "f4": "Doctor portal sharing",
+      "cta": "Start Pro trial"
+    },
+    "clinical": {
+      "name": "Clinical",
+      "desc": "For healthcare providers",
+      "price": "R$99",
+      "f1": "Everything in Pro",
+      "f2": "Multi-patient dashboard",
+      "f3": "Lab integration",
+      "f4": "Priority support",
+      "cta": "Contact sales"
+    }
+  },
+  "cta": {
+    "title": "Take control of your health today",
+    "subtitle": "Join thousands who are already using Avizo Nexus to live healthier, longer lives.",
+    "button": "Create free account"
+  },
+  "footer": {
+    "desc": "Predictive health intelligence platform. Monitor, understand, and act on your health data before problems arise.",
+    "product": "Product",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "contact": "Contact",
+    "copyright": "© {{year}} Avizo Health. All rights reserved."
+  }
+}

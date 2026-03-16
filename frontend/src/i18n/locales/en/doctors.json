@@ -1,0 +1,12 @@
+{
+  "title": "My Doctors",
+  "subtitle": "Manage your healthcare providers",
+  "inviteDoctor": "Invite Doctor",
+  "doctorEmail": "Doctor's email",
+  "sendInvite": "Send Invite",
+  "inviteError": "Doctor not found or already linked",
+  "noDoctors": "No doctors linked",
+  "noDoctorsDesc": "Invite your doctor to share your health data and receive better care.",
+  "sharingInfo": "Data Sharing",
+  "sharingInfoDesc": "When you link a doctor, they can see your vital signs, alerts, and health history in real time. You can remove access at any time."
+}

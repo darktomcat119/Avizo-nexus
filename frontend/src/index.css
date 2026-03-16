@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Dark (default) ── */
+:root, .dark {
+  --brand:   #6C63FF;
+  --brand-2: #A78BFA;
+  --bg:      #0D0D14;
+  --bg-2:    #13131F;
+  --bg-3:    #1A1A2E;
+  --surface: rgba(255,255,255,0.04);
+  --border:  rgba(255,255,255,0.08);
+  --text:    #F1F0FB;
+  --text-2:  #A09DB8;
+  --text-3:  #6B6885;
+  --success: #22D3A0;
+  --warning: #F59E0B;
+  --danger:  #F43F5E;
+  --info:    #38BDF8;
+}
+
+/* ── Light ── */
+.light {
+  --brand:   #5B52E8;
+  --brand-2: #7C3AED;
+  --bg:      #F8F7FF;
+  --bg-2:    #FFFFFF;
+  --bg-3:    #EEF0FF;
+  --surface: rgba(255,255,255,0.85);
+  --border:  rgba(0,0,0,0.08);
+  --text:    #1A1830;
+  --text-2:  #52506B;
+  --text-3:  #9896AE;
+  --success: #059669;
+  --warning: #D97706;
+  --danger:  #DC2626;
+  --info:    #0284C7;
+}
+
+/* ── Base ── */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root { min-height: 100svh; }
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 99px; }
+
+.glass {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+a, button { transition: all 0.15s ease; }
+
+/* Force input styling in dark mode */
+input, select, textarea {
+  color-scheme: dark;
+  background-color: var(--bg-2);
+  color: var(--text);
+}
+
+.light input, .light select, .light textarea {
+  color-scheme: light;
+}
+
+/* Remove browser autofill white background */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--text);
+  -webkit-box-shadow: 0 0 0px 1000px var(--bg-2) inset;
+  box-shadow: 0 0 0px 1000px var(--bg-2) inset;
+  transition: background-color 5000s ease-in-out 0s;
+}

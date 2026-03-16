@@ -1,0 +1,12 @@
+{
+  "title": "Meus Médicos",
+  "subtitle": "Gerencie seus profissionais de saúde",
+  "inviteDoctor": "Convidar Médico",
+  "doctorEmail": "E-mail do médico",
+  "sendInvite": "Enviar Convite",
+  "inviteError": "Médico não encontrado ou já vinculado",
+  "noDoctors": "Nenhum médico vinculado",
+  "noDoctorsDesc": "Convide seu médico para compartilhar seus dados de saúde e receber melhor atendimento.",
+  "sharingInfo": "Compartilhamento de Dados",
+  "sharingInfoDesc": "Quando você vincula um médico, ele pode ver seus sinais vitais, alertas e histórico de saúde em tempo real. Você pode remover o acesso a qualquer momento."
+}

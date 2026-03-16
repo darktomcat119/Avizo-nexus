@@ -1,0 +1,122 @@
+{
+  "nav": {
+    "features": "Funcionalidades",
+    "howItWorks": "Como funciona",
+    "testimonials": "Depoimentos",
+    "pricing": "Planos",
+    "login": "Entrar",
+    "getStarted": "Comece agora"
+  },
+  "hero": {
+    "badge": "Inteligência Preditiva em Saúde",
+    "title1": "Sua saúde,",
+    "titleHighlight": "prevista",
+    "title2": "antes de acontecer.",
+    "subtitle": "O Avizo Nexus monitora seus sinais vitais em tempo real, detecta padrões antes que se tornem problemas e conecta você diretamente ao seu médico quando mais importa.",
+    "cta": "Comece grátis",
+    "ctaSecondary": "Veja como funciona",
+    "trust1": "Conforme LGPD",
+    "trust2": "Multi-idioma",
+    "trust3": "Sincronia em tempo real"
+  },
+  "stats": {
+    "vitals": { "value": "8+", "label": "Parâmetros vitais monitorados" },
+    "alerts": { "value": "24/7", "label": "Alertas inteligentes" },
+    "users": { "value": "100%", "label": "Dados sob seu controle" },
+    "uptime": { "value": "99.9%", "label": "Disponibilidade da plataforma" }
+  },
+  "features": {
+    "tag": "Plataforma completa",
+    "title": "Tudo que você precisa para cuidar da sua saúde",
+    "subtitle": "Do monitoramento em tempo real a insights preditivos, o Avizo Nexus oferece a você e ao seu médico uma visão completa do seu bem-estar.",
+    "vitals": { "title": "Sinais Vitais em Tempo Real", "desc": "Acompanhe pressão arterial, frequência cardíaca, SpO2, glicose, temperatura e muito mais com classificação automática." },
+    "score": { "title": "Pontuação de Saúde", "desc": "Uma pontuação dinâmica de 0 a 100 calculada a partir dos seus últimos sinais vitais, dando uma visão geral instantânea." },
+    "alerts": { "title": "Alertas Inteligentes", "desc": "Notificações automáticas quando qualquer sinal vital atinge níveis de atenção ou críticos. Seu médico também é avisado." },
+    "mind": { "title": "Bem-estar Mental", "desc": "Exercícios de respiração guiada, meditação, monitoramento de humor e ferramentas de gestão de estresse." },
+    "nutrition": { "title": "Acompanhamento Nutricional", "desc": "Registre refeições, acompanhe calorias, proteínas, carboidratos e gorduras. Receba recomendações personalizadas." },
+    "rewards": { "title": "Recompensas AVZO", "desc": "Ganhe tokens AVZO por hábitos saudáveis, completar missões e manter sequências. Troque por recompensas reais." },
+    "predictive": { "title": "Cuidado Preditivo", "desc": "Análise por IA detecta tendências e riscos de saúde antes que se agravem, permitindo prevenção proativa." },
+    "doctors": { "title": "Portal do Médico", "desc": "Compartilhe seus dados de saúde diretamente com seu médico. Ele vê seus sinais vitais, alertas e histórico em tempo real." },
+    "privacy": { "title": "Privacidade em Primeiro Lugar", "desc": "Tratamento de dados conforme LGPD. Você escolhe o que compartilhar, com quem, e pode exportar ou excluir seus dados a qualquer momento." }
+  },
+  "preview": {
+    "tag": "Painel Clínico",
+    "title": "Monitoramento profissional ao alcance das suas mãos",
+    "subtitle": "Uma interface limpa e intuitiva projetada para pacientes e profissionais de saúde."
+  },
+  "howItWorks": {
+    "tag": "Configuração simples",
+    "title": "Comece em minutos, não em horas",
+    "subtitle": "Começar com o Avizo Nexus é rápido e direto.",
+    "step1": { "title": "Crie sua conta", "desc": "Cadastre-se gratuitamente e complete o onboarding de saúde em apenas 2 minutos." },
+    "step2": { "title": "Conecte seus dispositivos", "desc": "Pareie seu wearable ou insira seus sinais vitais manualmente. Suportamos Garmin, SEER e mais." },
+    "step3": { "title": "Receba sua Pontuação", "desc": "Sua pontuação dinâmica é calculada automaticamente a partir dos seus dados mais recentes." },
+    "step4": { "title": "Fique à frente da sua saúde", "desc": "Receba alertas inteligentes, insights preditivos e compartilhe tudo com seu médico." }
+  },
+  "ecosystem": {
+    "tag": "Ecossistema conectado",
+    "title": "Uma plataforma, todos os seus dados de saúde",
+    "desc": "O Avizo Nexus se integra com wearables, sistemas laboratoriais e dispositivos clínicos para oferecer uma carteira de saúde unificada que você pode levar a qualquer lugar.",
+    "item1": "Sincronização com Garmin, SEER e wearables",
+    "item2": "Integração laboratorial com análise automática",
+    "item3": "Passaporte digital de vacinas com QR code",
+    "item4": "Exportação de dados em PDF e formatos estruturados"
+  },
+  "testimonials": {
+    "tag": "O que dizem",
+    "title": "Confiado por pacientes e médicos",
+    "t1": { "name": "Dra. Carolina Mendes", "role": "Cardiologista", "text": "O Avizo Nexus me dá visibilidade em tempo real dos sinais vitais dos meus pacientes entre consultas. O sistema de alertas me ajudou a detectar episódios hipertensivos precocemente." },
+    "t2": { "name": "Rafael Oliveira", "role": "Paciente, 42 anos", "text": "Eu nunca acompanhei minha saúde antes. A pontuação e o sistema de recompensas fazem parecer um jogo. Estou consistente há 3 meses." },
+    "t3": { "name": "Dr. Marcos Vieira", "role": "Clínico Geral", "text": "O módulo de cuidado preditivo é revolucionário. Consigo ver tendências se formando semanas antes dos meus pacientes perceberem sintomas." }
+  },
+  "pricing": {
+    "tag": "Preços simples",
+    "title": "Planos para cada jornada de saúde",
+    "subtitle": "Comece grátis, faça upgrade quando precisar. Sem taxas ocultas, cancele quando quiser.",
+    "period": "mês",
+    "popular": "Mais popular",
+    "free": {
+      "name": "Básico",
+      "desc": "Acompanhamento essencial de saúde",
+      "price": "R$0",
+      "f1": "Inserção manual de sinais vitais",
+      "f2": "Pontuação de Saúde",
+      "f3": "Alertas básicos",
+      "cta": "Comece grátis"
+    },
+    "pro": {
+      "name": "Pro",
+      "desc": "Inteligência de saúde completa",
+      "price": "R$29",
+      "f1": "Tudo do Básico",
+      "f2": "Integração com dispositivos",
+      "f3": "Cuidado Preditivo com IA",
+      "f4": "Compartilhamento com médico",
+      "cta": "Iniciar teste Pro"
+    },
+    "clinical": {
+      "name": "Clínico",
+      "desc": "Para profissionais de saúde",
+      "price": "R$99",
+      "f1": "Tudo do Pro",
+      "f2": "Painel multi-paciente",
+      "f3": "Integração laboratorial",
+      "f4": "Suporte prioritário",
+      "cta": "Falar com vendas"
+    }
+  },
+  "cta": {
+    "title": "Assuma o controle da sua saúde hoje",
+    "subtitle": "Junte-se a milhares que já usam o Avizo Nexus para viver de forma mais saudável e longeva.",
+    "button": "Criar conta grátis"
+  },
+  "footer": {
+    "desc": "Plataforma de inteligência preditiva em saúde. Monitore, entenda e aja sobre seus dados de saúde antes que problemas surjam.",
+    "product": "Produto",
+    "legal": "Legal",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos de Uso",
+    "contact": "Contato",
+    "copyright": "© {{year}} Avizo Health. Todos os direitos reservados."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Nutrition",
+  "subtitle": "Track meals and monitor your diet",
+  "addMeal": "Add meal",
+  "mealType": "Meal type",
+  "description": "Description",
+  "descPlaceholder": "What did you eat?",
+  "calories": "Calories",
+  "proteins": "Proteins",
+  "carbs": "Carbs",
+  "fats": "Fats",
+  "save": "Save",
+  "cancel": "Cancel",
+  "todaysMeals": "Today's Meals",
+  "noMeals": "No meals logged today",
+  "mealHistory": "Meal History",
+  "types": {
+    "breakfast": "Breakfast",
+    "lunch": "Lunch",
+    "dinner": "Dinner",
+    "snack": "Snack"
+  }
+}

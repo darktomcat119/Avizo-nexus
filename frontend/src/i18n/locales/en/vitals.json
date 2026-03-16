@@ -1,0 +1,21 @@
+{
+  "title": "Vital Signs",
+  "subtitle": "Monitor and track your health metrics",
+  "add": "Add vital",
+  "type": "Type",
+  "value": "Value",
+  "save": "Save",
+  "history": "History",
+  "recentReadings": "Recent Readings",
+  "noData": "No data yet",
+  "types": {
+    "heart_rate": "Heart Rate",
+    "blood_pressure": "Blood Pressure",
+    "oxygen": "Blood Oxygen",
+    "temperature": "Temperature",
+    "glucose": "Glucose",
+    "respiratory_rate": "Respiratory Rate",
+    "stress_index": "Stress Index",
+    "sleep_score": "Sleep Score"
+  }
+}

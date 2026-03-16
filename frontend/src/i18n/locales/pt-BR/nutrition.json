@@ -1,0 +1,23 @@
+{
+  "title": "Nutrição",
+  "subtitle": "Registre refeições e monitore sua dieta",
+  "addMeal": "Adicionar refeição",
+  "mealType": "Tipo de refeição",
+  "description": "Descrição",
+  "descPlaceholder": "O que você comeu?",
+  "calories": "Calorias",
+  "proteins": "Proteínas",
+  "carbs": "Carboidratos",
+  "fats": "Gorduras",
+  "save": "Salvar",
+  "cancel": "Cancelar",
+  "todaysMeals": "Refeições de Hoje",
+  "noMeals": "Nenhuma refeição registrada hoje",
+  "mealHistory": "Histórico de Refeições",
+  "types": {
+    "breakfast": "Café da manhã",
+    "lunch": "Almoço",
+    "dinner": "Jantar",
+    "snack": "Lanche"
+  }
+}

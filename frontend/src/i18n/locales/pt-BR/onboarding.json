@@ -1,0 +1,31 @@
+{
+  "step": "Passo {{current}} de {{total}}",
+  "fullName": "Nome completo",
+  "birthDate": "Data de nascimento",
+  "gender": "Gênero",
+  "selectGender": "Selecione o gênero",
+  "male": "Masculino",
+  "female": "Feminino",
+  "other": "Outro",
+  "height": "Altura",
+  "weight": "Peso",
+  "bloodType": "Tipo sanguíneo",
+  "selectBloodType": "Selecione o tipo",
+  "back": "Voltar",
+  "next": "Próximo",
+  "complete": "Concluir",
+  "step1": { "title": "Sobre você", "subtitle": "Nos diga seu nome e informações básicas" },
+  "step2": { "title": "Biometria", "subtitle": "Nos ajude a calcular suas métricas de saúde" },
+  "step3": { "title": "Seus objetivos", "subtitle": "O que você quer alcançar?" },
+  "step4": { "title": "Privacidade", "subtitle": "Seus dados são protegidos pela LGPD" },
+  "goals": {
+    "monitor_vitals": "Monitorar sinais vitais",
+    "lose_weight": "Perder peso",
+    "eat_better": "Comer melhor",
+    "sleep_better": "Dormir melhor",
+    "reduce_stress": "Reduzir estresse",
+    "preventive_care": "Cuidado preventivo"
+  },
+  "step4.lgpdText": "De acordo com a Lei Geral de Proteção de Dados (LGPD), seus dados de saúde são criptografados e armazenados com segurança. Você mantém controle total: pode exportar, compartilhar com seu médico ou excluir seus dados a qualquer momento. Nunca vendemos ou compartilhamos seus dados com terceiros sem seu consentimento explícito.",
+  "step4.agreeConsent": "Concordo com o tratamento dos meus dados de saúde conforme a LGPD"
+}

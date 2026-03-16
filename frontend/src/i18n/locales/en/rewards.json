@@ -1,0 +1,38 @@
+{
+  "title": "AVZO Rewards",
+  "subtitle": "Earn and redeem tokens for healthy habits",
+  "yourBalance": "Your balance",
+  "tabs": {
+    "overview": "Overview",
+    "history": "History",
+    "rewards": "Rewards"
+  },
+  "howToEarn": "How to Earn",
+  "earn": {
+    "dailyCheckin": "Complete daily check-in",
+    "logVitals": "Log vital signs",
+    "completeMission": "Complete a mission",
+    "weekStreak": "7-day streak",
+    "mindfulness": "Mindfulness exercise",
+    "labTest": "Complete lab test"
+  },
+  "recentTransactions": "Recent Transactions",
+  "noTransactions": "No transactions yet",
+  "howItWorks": "How It Works",
+  "steps": {
+    "s1": {
+      "title": "Earn",
+      "desc": "Complete healthy actions to earn $AVZO tokens"
+    },
+    "s2": {
+      "title": "Track",
+      "desc": "Monitor your balance and transaction history"
+    },
+    "s3": {
+      "title": "Redeem",
+      "desc": "Exchange tokens for real health rewards"
+    }
+  },
+  "transactionHistory": "Transaction History",
+  "redeem": "Redeem"
+}

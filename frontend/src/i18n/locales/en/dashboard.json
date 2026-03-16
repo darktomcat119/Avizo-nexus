@@ -1,0 +1,46 @@
+{
+  "title": "Dashboard",
+  "subtitle": "Smart monitoring of your health",
+  "greeting": "Good {{time}}, {{name}}",
+  "healthScore": {
+    "title": "Health Score",
+    "compute": "Update score",
+    "noData": "No score yet"
+  },
+  "quickStats": {
+    "vitals": "Vital Signs",
+    "activity": "Activity",
+    "steps": "Steps",
+    "calories": "Calories",
+    "connected": "Avizo Pulse Connected"
+  },
+  "vitals": {
+    "title": "Latest Vitals",
+    "heart_rate": "Heart rate",
+    "oxygen": "Blood oxygen",
+    "temperature": "Temperature",
+    "glucose": "Glucose",
+    "blood_pressure": "Blood pressure",
+    "respiratory_rate": "Respiratory rate",
+    "stress_index": "Stress index",
+    "sleep_score": "Sleep score",
+    "noData": "No vitals yet"
+  },
+  "alerts": {
+    "title": "Smart Alerts",
+    "empty": "No alerts",
+    "markAllRead": "Mark all as read",
+    "telemedicine": "Telemedicine",
+    "scheduleExam": "Schedule Exam"
+  },
+  "tokens": {
+    "title": "AVZO Tokens",
+    "balance": "Your balance"
+  },
+  "quickActions": {
+    "title": "Quick Actions",
+    "checkup": "Schedule Check-up",
+    "history": "View History",
+    "report": "Export Report"
+  }
+}

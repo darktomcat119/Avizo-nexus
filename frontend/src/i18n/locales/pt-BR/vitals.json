@@ -1,0 +1,21 @@
+{
+  "title": "Sinais Vitais",
+  "subtitle": "Monitore e acompanhe suas métricas de saúde",
+  "add": "Adicionar",
+  "type": "Tipo",
+  "value": "Valor",
+  "save": "Salvar",
+  "history": "Histórico",
+  "recentReadings": "Leituras Recentes",
+  "noData": "Sem dados ainda",
+  "types": {
+    "heart_rate": "Frequência Cardíaca",
+    "blood_pressure": "Pressão Arterial",
+    "oxygen": "Oxigenação",
+    "temperature": "Temperatura",
+    "glucose": "Glicose",
+    "respiratory_rate": "Frequência Respiratória",
+    "stress_index": "Índice de Estresse",
+    "sleep_score": "Qualidade do Sono"
+  }
+}

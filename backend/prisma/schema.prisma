@@ -1,0 +1,751 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ─── USERS ───────────────────────────────────────
+
+model User {
+  id                        Int       @id @default(autoincrement())
+  username                  String    @unique
+  email                     String    @unique
+  password                  String
+  fullName                  String?
+  phone                     String?
+  birthDate                 DateTime?
+  gender                    String?
+  cpf                       String?   @unique
+  profilePicture            String?
+  height                    Float?
+  weight                    Float?
+  imc                       Float?
+  bloodType                 String?
+  conditions                String[]  @default([])
+  medications               String[]  @default([])
+  allergies                 String[]  @default([])
+  surgeries                 String[]  @default([])
+  isPregnant                Boolean   @default(false)
+  isSmoker                  Boolean   @default(false)
+  physicalActivityFrequency String?
+  doctorName                String?
+  doctorSpecialty           String?
+  doctorCrm                 String?
+  doctorEmail               String?
+  doctorPhone               String?
+  doctorSendAlerts          Boolean   @default(false)
+  doctorSendReports         Boolean   @default(false)
+  basalHeartRate            Int?
+  basalBloodPressure        String?
+  basalGlucose              Float?
+  basalSpo2                 Float?
+  basalTemperature          Float?
+  averageDailySteps         Int?
+  healthGoals               String[]  @default([])
+  lgpdConsent               Boolean   @default(false)
+  lgpdConsentDate           DateTime?
+  clinicalDataConsent       Boolean   @default(false)
+  sharingLevel              String    @default("only_doctor")
+  isDemoUser                Boolean   @default(false)
+  onboardingCompleted       Boolean   @default(false)
+  createdAt                 DateTime  @default(now())
+  updatedAt                 DateTime  @updatedAt
+
+  passwordResetTokens       PasswordResetToken[]
+  vitalSigns                VitalSign[]
+  healthScores              HealthScore[]
+  alerts                    Alert[]
+  mealRecords               MealRecord[]
+  moodRecords               MoodRecord[]
+  userBadges                UserBadge[]
+  userMissions              UserMission[]
+  userExercises             UserExercise[]
+  vaccines                  Vaccine[]
+  labTests                  LabTest[]
+  labIntegrations           LabIntegration[]
+  deviceIntegrations        DeviceIntegration[]
+  pulseDevices              PulseDevice[]
+  pulseNotifications        PulseNotification[]
+  predictiveCare            PredictiveCare[]
+  travelHistory             TravelHistory[]
+  wellnessRecommendations   WellnessRecommendation[]
+  recommendationFeedback    RecommendationFeedback[]
+  wellnessGoals             WellnessGoal[]
+  userTokens                UserToken?
+  tokenTransactions         TokenTransaction[]
+  userRewards               UserReward[]
+  doctorPatients            DoctorPatient[]
+}
+
+model PasswordResetToken {
+  id        Int      @id @default(autoincrement())
+  userId    Int
+  token     String   @unique
+  expiresAt DateTime
+  used      Boolean  @default(false)
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+// ─── VITALS ──────────────────────────────────────
+
+model VitalSign {
+  id        Int         @id @default(autoincrement())
+  userId    Int
+  type      VitalType
+  value     String
+  status    VitalStatus @default(normal)
+  timestamp DateTime    @default(now())
+  user      User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, type])
+  @@index([userId, timestamp])
+}
+
+enum VitalType {
+  blood_pressure
+  heart_rate
+  oxygen
+  temperature
+  glucose
+  respiratory_rate
+  stress_index
+  sleep_score
+}
+
+enum VitalStatus {
+  normal
+  warning
+  critical
+}
+
+model HealthScore {
+  id        Int         @id @default(autoincrement())
+  userId    Int
+  score     Int
+  status    ScoreStatus
+  timestamp DateTime    @default(now())
+  user      User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+enum ScoreStatus {
+  poor
+  fair
+  good
+  excellent
+}
+
+// ─── ALERTS ──────────────────────────────────────
+
+model Alert {
+  id          Int       @id @default(autoincrement())
+  userId      Int
+  title       String
+  description String
+  type        AlertType @default(info)
+  alertType   String?
+  relatedTo   String?
+  isRead      Boolean   @default(false)
+  timestamp   DateTime  @default(now())
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  pulseNotifications PulseNotification[]
+
+  @@index([userId, isRead])
+}
+
+enum AlertType {
+  danger
+  warning
+  info
+  success
+}
+
+// ─── NUTRITION ───────────────────────────────────
+
+model MealRecord {
+  id          Int      @id @default(autoincrement())
+  userId      Int
+  mealType    MealType
+  description String
+  calories    Float?
+  proteins    Float?
+  carbs       Float?
+  fats        Float?
+  timestamp   DateTime @default(now())
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+enum MealType {
+  breakfast
+  lunch
+  dinner
+  snack
+}
+
+// ─── MIND ────────────────────────────────────────
+
+model MoodRecord {
+  id        Int       @id @default(autoincrement())
+  userId    Int
+  mood      MoodLevel
+  notes     String?
+  timestamp DateTime  @default(now())
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+enum MoodLevel {
+  terrible
+  bad
+  neutral
+  good
+  great
+}
+
+model MindfulnessExercise {
+  id              Int              @id @default(autoincrement())
+  title           String
+  description     String
+  durationMinutes Int
+  icon            String?
+  type            ExerciseType
+  category        ExerciseCategory
+  seriesDay       Int?
+  seriesId        String?
+  userExercises   UserExercise[]
+}
+
+enum ExerciseType {
+  breathing
+  meditation
+  body_scan
+}
+
+enum ExerciseCategory {
+  relaxamento
+  ansiedade
+  foco
+  sono
+}
+
+model UserExercise {
+  id             Int                 @id @default(autoincrement())
+  userId         Int
+  exerciseId     Int
+  completionDate DateTime            @default(now())
+  user           User                @relation(fields: [userId], references: [id], onDelete: Cascade)
+  exercise       MindfulnessExercise @relation(fields: [exerciseId], references: [id])
+
+  @@index([userId])
+}
+
+// ─── GAMIFICATION ────────────────────────────────
+
+model Badge {
+  id          Int           @id @default(autoincrement())
+  title       String
+  description String
+  icon        String?
+  category    BadgeCategory
+  userBadges  UserBadge[]
+}
+
+enum BadgeCategory {
+  nutrition
+  mind
+  move
+  sleep
+  vitals
+  general
+}
+
+model UserBadge {
+  id         Int      @id @default(autoincrement())
+  userId     Int
+  badgeId    Int
+  earnedDate DateTime @default(now())
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  badge      Badge    @relation(fields: [badgeId], references: [id])
+
+  @@unique([userId, badgeId])
+}
+
+model Mission {
+  id           Int           @id @default(autoincrement())
+  title        String
+  description  String
+  icon         String?
+  category     BadgeCategory
+  targetValue  Float
+  reward       Int
+  userMissions UserMission[]
+}
+
+model UserMission {
+  id            Int           @id @default(autoincrement())
+  userId        Int
+  missionId     Int
+  currentValue  Float         @default(0)
+  status        MissionStatus @default(in_progress)
+  startDate     DateTime      @default(now())
+  completedDate DateTime?
+  user          User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  mission       Mission       @relation(fields: [missionId], references: [id])
+
+  @@index([userId])
+}
+
+enum MissionStatus {
+  in_progress
+  completed
+  abandoned
+}
+
+// ─── REWARDS ─────────────────────────────────────
+
+model UserToken {
+  id          Int      @id @default(autoincrement())
+  userId      Int      @unique
+  balance     Int      @default(0)
+  lastUpdated DateTime @updatedAt
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model TokenTransaction {
+  id          Int           @id @default(autoincrement())
+  userId      Int
+  amount      Int
+  description String
+  category    TokenCategory
+  sourceId    String?
+  sourceType  String?
+  createdAt   DateTime      @default(now())
+  user        User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+enum TokenCategory {
+  vital_sign
+  mindfulness
+  health_score
+  daily_checkin
+  streak
+  mission
+  badge
+  redeem
+  manual
+}
+
+model TokenReward {
+  id                Int          @id @default(autoincrement())
+  title             String
+  description       String
+  imageUrl          String?
+  category          String
+  cost              Int
+  available         Boolean      @default(true)
+  limitedQuantity   Boolean      @default(false)
+  remainingQuantity Int?
+  startDate         DateTime?
+  endDate           DateTime?
+  userRewards       UserReward[]
+}
+
+model UserReward {
+  id              Int          @id @default(autoincrement())
+  userId          Int
+  rewardId        Int
+  redeemDate      DateTime     @default(now())
+  status          RewardStatus @default(pending)
+  fulfillmentDate DateTime?
+  user            User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  reward          TokenReward  @relation(fields: [rewardId], references: [id])
+
+  @@index([userId])
+}
+
+enum RewardStatus {
+  pending
+  fulfilled
+  cancelled
+}
+
+// ─── VACCINES ────────────────────────────────────
+
+model Vaccine {
+  id            Int      @id @default(autoincrement())
+  userId        Int
+  name          String
+  manufacturer  String?
+  batch         String?
+  date          DateTime
+  expiryDate    DateTime?
+  facility      String?
+  country       String?
+  disease       String?
+  certificateId String?
+  isVerified    Boolean  @default(false)
+  qrCode        String?
+  createdAt     DateTime @default(now())
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+// ─── LAB TESTS ───────────────────────────────────
+
+model LabTest {
+  id         Int           @id @default(autoincrement())
+  userId     Int
+  testName   String
+  testType   LabTestType
+  testDate   DateTime
+  labName    String?
+  status     LabTestStatus @default(pendente)
+  source     LabTestSource @default(manual)
+  uploadFile String?
+  parsedData Json?
+  timestamp  DateTime      @default(now())
+  user       User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  results    LabTestResult[]
+
+  @@index([userId])
+}
+
+enum LabTestType {
+  sangue
+  urina
+  imagem
+  outro
+}
+
+enum LabTestStatus {
+  completo
+  pendente
+  cancelado
+}
+
+enum LabTestSource {
+  upload
+  api
+  manual
+}
+
+model LabTestResult {
+  id             Int      @id @default(autoincrement())
+  testId         Int
+  parameterName  String
+  parameterValue String
+  unit           String?
+  referenceRange String?
+  abnormal       Boolean  @default(false)
+  criticalValue  Boolean  @default(false)
+  timestamp      DateTime @default(now())
+  test           LabTest  @relation(fields: [testId], references: [id], onDelete: Cascade)
+}
+
+model LabIntegration {
+  id           Int                  @id @default(autoincrement())
+  userId       Int
+  labName      String
+  accessToken  String?
+  refreshToken String?
+  expiryDate   DateTime?
+  lastSync     DateTime?
+  status       LabIntegrationStatus @default(pendente)
+  consentDate  DateTime?
+  timestamp    DateTime             @default(now())
+  user         User                 @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+enum LabIntegrationStatus {
+  ativo
+  pendente
+  expirado
+  falha
+}
+
+// ─── DEVICES ─────────────────────────────────────
+
+model DeviceIntegration {
+  id           Int      @id @default(autoincrement())
+  userId       Int
+  deviceType   String
+  deviceId     String
+  accessToken  String?
+  refreshToken String?
+  tokenExpires DateTime?
+  lastSync     DateTime?
+  status       String   @default("active")
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model PulseDevice {
+  id               Int                @id @default(autoincrement())
+  deviceId         String             @unique
+  userId           Int
+  model            String?
+  firmwareVersion  String?
+  connected        Boolean            @default(false)
+  batteryLevel     Int?
+  lastSeen         DateTime?
+  serialNumber     String?
+  manufactureDate  DateTime?
+  activationDate   DateTime?
+  registrationDate DateTime           @default(now())
+  user             User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  notifications    PulseNotification[]
+
+  @@index([userId])
+}
+
+model PulseNotification {
+  id               Int           @id @default(autoincrement())
+  notificationId   String        @unique
+  userId           Int
+  deviceId         String?
+  title            String
+  description      String?
+  severity         PulseSeverity @default(info)
+  timestamp        DateTime      @default(now())
+  read             Boolean       @default(false)
+  requiresAction   Boolean       @default(false)
+  actionType       String?
+  relatedParameter String?
+  relatedAlertId   Int?
+  source           String        @default("nexus")
+  user             User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  relatedAlert     Alert?        @relation(fields: [relatedAlertId], references: [id])
+  device           PulseDevice?  @relation(fields: [deviceId], references: [deviceId])
+
+  @@index([userId, read])
+}
+
+enum PulseSeverity {
+  critical
+  warning
+  info
+  success
+}
+
+// ─── DOCTORS ─────────────────────────────────────
+
+model Doctor {
+  id             Int             @id @default(autoincrement())
+  crm            String          @unique
+  name           String
+  email          String          @unique
+  password       String
+  specialty      String?
+  phone          String?
+  clinic         String?
+  address        String?
+  profilePicture String?
+  isActive       Boolean         @default(true)
+  lastLogin      DateTime?
+  createdAt      DateTime        @default(now())
+  patients       DoctorPatient[]
+}
+
+model DoctorPatient {
+  id               Int              @id @default(autoincrement())
+  doctorId         Int
+  patientId        Int
+  relationshipType RelationshipType @default(primary)
+  shareAlerts      Boolean          @default(true)
+  shareReports     Boolean          @default(false)
+  createdAt        DateTime         @default(now())
+  doctor           Doctor           @relation(fields: [doctorId], references: [id], onDelete: Cascade)
+  patient          User             @relation(fields: [patientId], references: [id], onDelete: Cascade)
+
+  @@unique([doctorId, patientId])
+}
+
+enum RelationshipType {
+  primary
+  consulting
+  emergency
+}
+
+// ─── PREDICTIVE ──────────────────────────────────
+
+model PredictiveCare {
+  id             Int       @id @default(autoincrement())
+  userId         Int
+  metricType     String
+  riskLevel      RiskLevel
+  currentValue   String?
+  prediction     String
+  probability    Int
+  recommendation String
+  createdAt      DateTime  @default(now())
+  user           User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+enum RiskLevel {
+  low
+  medium
+  high
+}
+
+// ─── TRAVEL ──────────────────────────────────────
+
+model TravelHistory {
+  id            Int           @id @default(autoincrement())
+  userId        Int
+  destination   String
+  country       String
+  arrivalDate   DateTime
+  departureDate DateTime?
+  purpose       TravelPurpose @default(tourism)
+  active        Boolean       @default(true)
+  latitude      Float?
+  longitude     Float?
+  riskLevel     RiskLevel     @default(low)
+  createdAt     DateTime      @default(now())
+  user          User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, active])
+}
+
+enum TravelPurpose {
+  business
+  tourism
+  health
+  other
+}
+
+model DiseaseOutbreak {
+  id               Int            @id @default(autoincrement())
+  disease          String
+  region           String
+  country          String
+  startDate        DateTime
+  endDate          DateTime?
+  status           OutbreakStatus @default(active)
+  riskLevel        RiskLevel
+  reportedCases    Int?
+  requiredVaccines String[]       @default([])
+  source           String
+  lastUpdated      DateTime       @updatedAt
+  latitude         Float?
+  longitude        Float?
+  createdAt        DateTime       @default(now())
+}
+
+enum OutbreakStatus {
+  active
+  contained
+  resolved
+}
+
+// ─── WELLNESS ────────────────────────────────────
+
+model WellnessRecommendation {
+  id              Int                    @id @default(autoincrement())
+  userId          Int
+  category        RecommendationCategory
+  type            RecommendationType
+  priority        RecommendationPriority
+  title           String
+  description     String
+  actionItems     Json?
+  rationale       String?
+  dataUsed        Json?
+  targetMetrics   Json?
+  estimatedImpact String?
+  timeframe       String?
+  status          RecommendationStatus   @default(active)
+  confidence      Float
+  source          String                 @default("ai_analysis")
+  createdAt       DateTime               @default(now())
+  updatedAt       DateTime               @updatedAt
+  completedAt     DateTime?
+  dismissedAt     DateTime?
+  user            User                   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  feedback        RecommendationFeedback[]
+
+  @@index([userId, status])
+}
+
+enum RecommendationCategory {
+  nutrition
+  exercise
+  sleep
+  stress
+  medical
+  preventive
+}
+
+enum RecommendationType {
+  immediate
+  weekly
+  monthly
+  ongoing
+}
+
+enum RecommendationPriority {
+  low
+  medium
+  high
+  urgent
+}
+
+enum RecommendationStatus {
+  active
+  completed
+  dismissed
+  expired
+}
+
+model RecommendationFeedback {
+  id               Int                    @id @default(autoincrement())
+  recommendationId Int
+  userId           Int
+  rating           Int
+  helpful          Boolean?
+  followed         Boolean?
+  difficulty       String?
+  comments         String?
+  createdAt        DateTime               @default(now())
+  recommendation   WellnessRecommendation @relation(fields: [recommendationId], references: [id], onDelete: Cascade)
+  user             User                   @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model WellnessGoal {
+  id           Int        @id @default(autoincrement())
+  userId       Int
+  category     String
+  goalType     String
+  targetValue  Float
+  currentValue Float      @default(0)
+  unit         String?
+  startDate    DateTime   @default(now())
+  targetDate   DateTime?
+  status       GoalStatus @default(active)
+  progress     Float      @default(0)
+  milestones   Json?
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+  user         User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, status])
+}
+
+enum GoalStatus {
+  active
+  completed
+  paused
+  cancelled
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Painel",
+  "subtitle": "Monitoramento inteligente da sua saúde",
+  "greeting": "Boa {{time}}, {{name}}",
+  "healthScore": {
+    "title": "Pontuação de Saúde",
+    "compute": "Atualizar pontuação",
+    "noData": "Sem pontuação ainda"
+  },
+  "quickStats": {
+    "vitals": "Sinais Vitais",
+    "activity": "Atividade",
+    "steps": "Passos",
+    "calories": "Calorias",
+    "connected": "Avizo Pulse Conectado"
+  },
+  "vitals": {
+    "title": "Últimos Sinais Vitais",
+    "heart_rate": "Frequência cardíaca",
+    "oxygen": "Oxigenação",
+    "temperature": "Temperatura",
+    "glucose": "Glicose",
+    "blood_pressure": "Pressão arterial",
+    "respiratory_rate": "Frequência respiratória",
+    "stress_index": "Índice de estresse",
+    "sleep_score": "Qualidade do sono",
+    "noData": "Nenhum sinal vital"
+  },
+  "alerts": {
+    "title": "Alertas Inteligentes",
+    "empty": "Sem alertas",
+    "markAllRead": "Marcar todos como lidos",
+    "telemedicine": "Telemedicina",
+    "scheduleExam": "Agendar Exame"
+  },
+  "tokens": {
+    "title": "Tokens AVZO",
+    "balance": "Seu saldo"
+  },
+  "quickActions": {
+    "title": "Ações Rápidas",
+    "checkup": "Agendar Check-up",
+    "history": "Ver Histórico",
+    "report": "Exportar Relatório"
+  }
+}

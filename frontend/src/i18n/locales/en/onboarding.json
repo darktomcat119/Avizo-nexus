@@ -1,0 +1,31 @@
+{
+  "step": "Step {{current}} of {{total}}",
+  "fullName": "Full name",
+  "birthDate": "Date of birth",
+  "gender": "Gender",
+  "selectGender": "Select gender",
+  "male": "Male",
+  "female": "Female",
+  "other": "Other",
+  "height": "Height",
+  "weight": "Weight",
+  "bloodType": "Blood type",
+  "selectBloodType": "Select blood type",
+  "back": "Back",
+  "next": "Next",
+  "complete": "Complete",
+  "step1": { "title": "About you", "subtitle": "Tell us your name and basic info" },
+  "step2": { "title": "Biometrics", "subtitle": "Help us calculate your health metrics" },
+  "step3": { "title": "Your goals", "subtitle": "What do you want to achieve?" },
+  "step4": { "title": "Privacy", "subtitle": "Your data is protected by LGPD" },
+  "goals": {
+    "monitor_vitals": "Monitor vitals",
+    "lose_weight": "Lose weight",
+    "eat_better": "Eat better",
+    "sleep_better": "Sleep better",
+    "reduce_stress": "Reduce stress",
+    "preventive_care": "Preventive care"
+  },
+  "step4.lgpdText": "Under the Brazilian General Data Protection Law (LGPD), your health data is encrypted and stored securely. You maintain full control: you can export, share with your doctor, or delete your data at any time. We never sell or share your data with third parties without your explicit consent.",
+  "step4.agreeConsent": "I agree to the processing of my health data under LGPD"
+}
